@@ -1,20 +1,20 @@
 {
-  "name": "pyexcel_xlsx",
-  "package": "pyexcel-xlsx",
-  "version": "1.0.0",
-  "title": "مكتبة pyexcel_xlsx — مكتبة pyexcel_xlsx للغة APL للغة APL",
-  "description": "مكتبة pyexcel_xlsx للغة APL. كلمات عربية للغة APL تلف حزمة pyexcel_xlsx.",
-  "entry": "pyexcel_xlsx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyexcel-xlsx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyexcel_xlsx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyexcel_xlsx"
+ "name": "pyexcel_xlsx",
+ "package": "pyexcel-xlsx",
+ "version": "1.0.0",
+ "title": "مكتبة pyexcel_xlsx للغة APL",
+ "description": "مكتبة pyexcel_xlsx للغة APL. كلمات عربية للغة APL تلف حزمة pyexcel_xlsx.",
+ "entry": "pyexcel_xlsx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyexcel-xlsx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyexcel_xlsx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyexcel_xlsx"
 }
